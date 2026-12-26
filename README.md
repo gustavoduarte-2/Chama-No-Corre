@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="docs/capa.png" alt="Chama no Corre" width="100%">
+  <img src="docs/capa.png" alt="Chama no Corre" width="100%"> <img width="1920" height="630" alt="image" src="https://github.com/user-attachments/assets/23a057db-0f82-43b4-86f9-66bfa1a7b0b1" />
+
 </p>
 
 # Chama no Corre
