@@ -157,11 +157,7 @@ tests/                     testes automatizados
 docs/                      imagens e documentação
 ```
 
-## Próximos passos
 
-- Levar a interface do protótipo para a aplicação.
-- Publicar com HTTPS, limite de tentativas de login, expiração de sessão e um servidor de produção.
-- Pagamento por um provedor, GPS e notificações.
 
 ## Créditos
 
